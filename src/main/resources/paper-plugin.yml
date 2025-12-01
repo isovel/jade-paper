@@ -1,0 +1,8 @@
+name: jade-paper
+version: '1.0.0'
+main: ch.isota.jadePaper.JadePaper
+api-version: '1.21'
+prefix: jade
+authors: [ Garrett Watson ]
+description: Adds server-side support for modded clients using Jade
+website: https://isota.ch
